@@ -1,0 +1,9 @@
+﻿/target/
+/build/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+data/*.db
+logs/*.log
